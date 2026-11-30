@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Flooring Showroom</title>
+  <meta name="description" content="Interactive 3D luxury flooring showroom" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script>window.SHOWROOM_MODEL_B64 = "models/showroom.glb.b64.txt"; window.SHOWROOM_ENV_B64 = "textures/env_garden.hdr.b64.txt";</script>
+  <script type="module" crossorigin src="./assets/index-DPVKX3At.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BI3nxvr7.css">
+</head>
+<body>
+  <div id="app">
+    <canvas id="scene" aria-label="3D flooring showroom"></canvas>
+
+    <!-- Loading -->
+    <div id="loader" class="loader">
+      <div class="loader__inner">
+        <div class="brand brand--lg">Maison&nbsp;Sol</div>
+        <div class="loader__sub">Flooring Showroom</div>
+        <div class="loader__bar"><span id="loader-fill"></span></div>
+        <div class="loader__pct" id="loader-pct">Preparing the showroom…</div>
+      </div>
+    </div>
+
+    <!-- Top bar -->
+    <header class="topbar ui">
+      <div class="brand-block">
+        <div class="brand">Maison&nbsp;Sol</div>
+        <div class="brand-sub">Flooring Showroom</div>
+      </div>
+      <nav class="toolbar" aria-label="View controls">
+        <div class="views" id="views" role="group" aria-label="Viewpoints"></div>
+        <span class="toolbar__sep"></span>
+        <button class="icon-btn" id="btn-reset" title="Return to start (R)" aria-label="Return to starting position">
+          <svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.4-5.7" /><path d="M4 4v5h5" /></svg>
+          <span class="icon-btn__label">Reset</span>
+        </button>
+        <button class="icon-btn" id="btn-quality" title="Toggle render quality" aria-label="Toggle render quality">
+          <svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z" /></svg>
+          <span class="icon-btn__label" id="quality-label">High</span>
+        </button>
+        <button class="icon-btn" id="btn-help" title="Controls" aria-label="Show controls">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" /><path d="M9.5 9.5a2.5 2.5 0 1 1 3.4 2.3c-.6.3-.9.8-.9 1.4V14" /><path d="M12 17.2v.1" /></svg>
+        </button>
+        <button class="icon-btn" id="btn-fullscreen" title="Fullscreen" aria-label="Toggle fullscreen">
+          <svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" /></svg>
+        </button>
+      </nav>
+    </header>
+
+    <!-- Flooring selector -->
+    <section class="floor-panel ui" id="floor-panel" aria-label="Flooring collection">
+      <div class="floor-panel__head">
+        <div>
+          <div class="eyebrow">The Collection</div>
+          <h2 class="floor-panel__title" id="floor-title">Natural Oak</h2>
+        </div>
+        <p class="floor-panel__desc" id="floor-desc"></p>
+      </div>
+      <div class="floor-options" id="floor-options" role="radiogroup" aria-label="Flooring material"></div>
+    </section>
+
+    <!-- Start / pointer-lock overlay -->
+    <div class="enter ui" id="enter">
+      <button class="enter__btn" id="enter-btn">
+        <span class="enter__ring"></span>
+        <span>Click to explore</span>
+      </button>
+      <div class="enter__hint" id="enter-hint">WASD to walk · Mouse to look · Esc to release</div>
+    </div>
+
+    <div class="crosshair" id="crosshair"></div>
+
+    <!-- Help card -->
+    <aside class="help ui" id="help" hidden>
+      <div class="help__title">Controls</div>
+      <dl class="help__grid">
+        <dt><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></dt><dd>Walk</dd>
+        <dt>Mouse</dt><dd>Look around (click the scene first)</dd>
+        <dt><kbd>Shift</kbd></dt><dd>Walk faster</dd>
+        <dt><kbd>1</kbd>–<kbd>4</kbd></dt><dd>Switch flooring</dd>
+        <dt><kbd>R</kbd></dt><dd>Return to start</dd>
+        <dt><kbd>Esc</kbd></dt><dd>Release the mouse</dd>
+        <dt>Touch</dt><dd>Left thumb to walk, drag to look</dd>
+      </dl>
+      <button class="help__close" id="help-close">Got it</button>
+    </aside>
+
+    <!-- Touch joystick -->
+    <div class="joystick" id="joystick" aria-hidden="true"><div class="joystick__knob" id="joystick-knob"></div></div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </div>
+</body>
+</html>

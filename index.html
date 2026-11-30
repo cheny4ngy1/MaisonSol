@@ -1,0 +1,435 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Maison Sol | Premium Flooring Supply &amp; Installation</title>
+  <meta name="description" content="Premium vinyl, laminate, engineered wood, hardwood and tile flooring. Browse our range, compare pricing and request a tailored quotation." />
+  <meta name="theme-color" content="#14171a" />
+  <script>document.documentElement.classList.add("js")</script>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/styles.css" />
+<style>:root{padding:0!important}html,body{background:#fbfaf8}</style>
+<a class="skip" href="#main">Skip to content</a>
+
+  <!-- ============================== HEADER ============================== -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" aria-label="Main">
+        <a href="#home" class="nav__link" data-nav="home">Home</a>
+        <a href="#flooring" class="nav__link" data-nav="flooring">Our Flooring</a>
+        <a href="#pricing" class="nav__link" data-nav="pricing">Pricing</a>
+        <a href="#reviews" class="nav__link" data-nav="reviews">Reviews</a>
+        <a href="#contact" class="nav__link" data-nav="contact">Contact Us</a>
+      </nav>
+
+      <div class="header__right">
+        <a href="#contact" class="btn btn--ghost-light header__contact" data-cta="contact">Contact Us</a>
+        <a href="#flooring" class="btn btn--solid header__shop" data-cta="shop">Shop Now</a>
+        <a href="#home" class="logo" aria-label="Maison Sol - back to top" id="logo"></a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile drawer -->
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer__panel" role="dialog" aria-modal="true" aria-label="Menu">
+      <button class="drawer__x" type="button" data-close aria-label="Close menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      <nav class="drawer__nav" aria-label="Mobile">
+        <a href="#home">Home</a>
+        <a href="#flooring">Our Flooring</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact Us</a>
+      </nav>
+      <div class="drawer__cta">
+        <a href="#flooring" class="btn btn--solid btn--block" data-cta="shop">Shop Now</a>
+        <a href="#contact" class="btn btn--ghost btn--block" data-cta="contact">Contact Us</a>
+      </div>
+    </div>
+    <div class="drawer__scrim" data-close></div>
+  </div>
+
+  <main id="main">
+    <!-- ============================== HERO ============================== -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <picture class="hero__media">
+        <source media="(max-width: 700px)" srcset="img/hero-900.webp" />
+        <source media="(max-width: 1300px)" srcset="img/hero-1400.webp" />
+        <img src="img/hero.webp" alt="A bright living room with warm natural oak flooring and sunlight falling across the boards" width="1920" height="1080" fetchpriority="high" />
+      </picture>
+      <div class="hero__inner">
+        <p class="eyebrow eyebrow--light">Flooring supply &amp; installation</p>
+        <h1 id="hero-title">Floors that make<br />a home <em>feel finished.</em></h1>
+        <p class="hero__lead">From warm engineered oak to marble-look porcelain, we supply and install premium flooring chosen for the way you live, and finished with care.</p>
+        <div class="hero__cta">
+          <a href="#flooring" class="btn btn--solid btn--lg" data-cta="shop">Shop Now</a>
+          <a href="#contact" class="btn btn--ghost-light btn--lg" data-cta="contact">Contact Us</a>
+        </div>
+        <ul class="hero__points" aria-label="What we offer">
+          <li>Supply &amp; installation</li>
+          <li>Site measurement on request</li>
+          <li>Quotations tailored to your space</li>
+        </ul>
+      </div>
+      <a href="#flooring" class="hero__scroll" aria-label="Scroll to our flooring"><span></span></a>
+    </section>
+
+    <!-- ============================== SHOP ============================== -->
+    <section class="section section--paper" id="flooring" aria-labelledby="flooring-title">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="eyebrow">Our Flooring</p>
+          <h2 id="flooring-title">A considered range, <em>for every room.</em></h2>
+          <p class="section__lead">Eight flooring families, from practical vinyl to solid hardwood and large-format tile. Open any product for details, or request a quotation for your space.</p>
+        </header>
+        <div class="chips reveal" id="filters" role="group" aria-label="Filter flooring"></div>
+        <div class="grid" id="product-grid" aria-live="polite"></div>
+        <p class="note reveal" id="shop-note"></p>
+      </div>
+    </section>
+
+    <!-- ============================== PRICING ============================== -->
+    <section class="section section--stone" id="pricing" aria-labelledby="pricing-title">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="eyebrow">Pricing</p>
+          <h2 id="pricing-title">Clear pricing, <em>compared side by side.</em></h2>
+          <p class="section__lead">A quick guide to each flooring type: what it is, what it does well, and how it is priced.</p>
+        </header>
+        <div class="table-wrap reveal">
+          <table class="ptable" id="pricing-table">
+            <thead>
+              <tr>
+                <th scope="col">Flooring type</th>
+                <th scope="col">Price <span class="unit" data-unit></span></th>
+                <th scope="col">Material</th>
+                <th scope="col">Main benefits</th>
+                <th scope="col">Installation</th>
+                <th scope="col">Price includes</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <div class="disclaimer reveal">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.01"/></svg>
+          <p><strong>Please note.</strong> Final pricing depends on the material you select, the size of the area, any preparation work required (such as levelling or removal of existing flooring) and your installation requirements. Prices shown are a guide per <span data-unit-long></span>; your written quotation is the figure that applies.</p>
+        </div>
+        <div class="center reveal">
+          <a href="#contact" class="btn btn--solid btn--lg" data-cta="quote">Request a Quote</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== WHY CHOOSE US ============================== -->
+    <section class="section section--deep" id="why" aria-labelledby="why-title">
+      <div class="wrap">
+        <header class="section__head section__head--light reveal">
+          <p class="eyebrow eyebrow--light">Why Choose Us</p>
+          <h2 id="why-title">Beautiful floors start with <em>careful work.</em></h2>
+        </header>
+        <div class="why">
+          <article class="why__item reveal">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3l11 6v14l-11 6L5 23V9z"/><path d="M5 9l11 6 11-6M16 15v14"/></svg>
+            <h3>Quality you can see</h3>
+            <p>We select materials for how they look today and how they wear over time, and we are happy to explain the differences between them.</p>
+          </article>
+          <article class="why__item reveal">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 26l10-10M13 9l10 10M10 5l17 17-5 5L5 10z"/></svg>
+            <h3>Professional installation</h3>
+            <p>Preparation, laying and finishing handled with attention to detail, from the first plank to the last skirting.</p>
+          </article>
+          <article class="why__item reveal">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="4" width="10" height="10"/><rect x="18" y="4" width="10" height="10"/><rect x="4" y="18" width="10" height="10"/><rect x="18" y="18" width="10" height="10"/></svg>
+            <h3>Wide product variety</h3>
+            <p>Vinyl, SPC, laminate, engineered and solid wood, marble-look, porcelain and ceramic tiles, all in one place.</p>
+          </article>
+          <article class="why__item reveal">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 8h22v14H14l-6 5v-5H5z"/><path d="M10 13h12M10 17h8"/></svg>
+            <h3>Personal customer service</h3>
+            <p>A clear quotation, honest advice and a single point of contact from your first enquiry to the finished floor.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== PROJECTS ============================== -->
+    <section class="section section--paper" id="projects" aria-labelledby="projects-title">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="eyebrow">Our Previous Projects</p>
+          <h2 id="projects-title">Floors in <em>every setting.</em></h2>
+          <p class="section__lead">A look at how different floors transform a space. <span class="sample-inline" data-sample-only>These are sample 3D visualisations. Replace them with photographs of your own completed projects.</span></p>
+        </header>
+        <div class="gallery" id="gallery"></div>
+      </div>
+    </section>
+
+    <!-- ============================== INTERACTIVE 3D SAMPLE ============================== -->
+    <section class="sx" id="showroom" aria-labelledby="showroom-title">
+      <div class="wrap">
+        <header class="sx__head reveal">
+          <h2 id="showroom-title">Interactive 3D <em>Sample</em></h2>
+          <p>Walk around a living room and switch between oak, walnut, marble and stone floors. Click the room to start.</p>
+        </header>
+        <div class="sx__frame reveal" id="sx-frame">
+          <iframe id="sx-iframe" title="Interactive 3D flooring sample: walk around the room and change the floor" allow="fullscreen" allowfullscreen loading="lazy"></iframe>
+          <button class="sx__tap" id="sx-tap" type="button">Tap to explore the 3D room</button>
+          <button class="sx__exit" id="sx-exit" type="button">Exit 3D to scroll</button>
+        </div>
+        <p class="sx__hint">Desktop: <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> to walk, mouse to look, <kbd>1</kbd>–<kbd>4</kbd> to change the floor. Phone: left thumb to walk, drag to look.</p>
+      </div>
+    </section>
+
+    <!-- ============================== ABOUT ============================== -->
+    <section class="section section--stone" id="about" aria-labelledby="about-title">
+      <div class="wrap about">
+        <div class="about__media reveal">
+          <img src="img/about.webp" alt="Close-up of herringbone hardwood parquet flooring" loading="lazy" width="1100" height="1300" />
+        </div>
+        <div class="about__text reveal">
+          <p class="eyebrow">About Us</p>
+          <h2 id="about-title">Flooring, <em>done properly.</em></h2>
+          <p data-about-intro>We are a flooring supply and installation company helping homeowners, designers and businesses choose the right floor and have it laid well.</p>
+          <p data-about-body>Our approach is simple: understand the space, recommend materials that suit the way it is used, give a clear written quotation, and install with care. From a single room to a whole property, we treat every floor as the foundation of the interior.</p>
+          <p class="ph-text" data-about-placeholder>Add your company story here: how long you have been in business, the areas you serve and what makes your work special. Edit <code>js/config.js</code> and <code>index.html</code>.</p>
+          <dl class="stats" id="stats"></dl>
+          <a href="#contact" class="btn btn--ghost" data-cta="contact">Talk to us about your project</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== FAQ ============================== -->
+    <section class="section section--paper" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq">
+        <header class="section__head reveal">
+          <p class="eyebrow">Frequently Asked Questions</p>
+          <h2 id="faq-title">Answers to <em>common questions.</em></h2>
+          <p class="section__lead">Can’t find what you need? Send us an enquiry and we’ll be glad to help.</p>
+          <a href="#contact" class="btn btn--ghost" data-cta="contact">Ask a question</a>
+        </header>
+        <div class="faq__list reveal" id="faq-list"></div>
+      </div>
+    </section>
+
+    <!-- ============================== REVIEWS ============================== -->
+    <section class="section section--stone" id="reviews" aria-labelledby="reviews-title">
+      <div class="wrap">
+        <header class="section__head section__head--row reveal">
+          <div>
+            <p class="eyebrow">Customer Reviews</p>
+            <h2 id="reviews-title">What our customers <em>say.</em></h2>
+          </div>
+          <div class="carousel__nav" aria-label="Review navigation">
+            <button class="arrow" id="rev-prev" aria-label="Previous reviews"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+            <button class="arrow" id="rev-next" aria-label="Next reviews"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+          </div>
+        </header>
+        <div class="carousel reveal" id="rev-track" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Customer reviews"></div>
+        <p class="note" id="rev-note"></p>
+        <div class="center">
+          <a class="btn btn--ghost" id="rev-more" href="#" target="_blank" rel="noopener noreferrer">Read More Reviews</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== CONTACT ============================== -->
+    <section class="section section--paper contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact__grid">
+        <aside class="contact__info reveal">
+          <p class="eyebrow">Contact Us</p>
+          <h2 id="contact-title">Request your <em>flooring quotation.</em></h2>
+          <p>Tell us about your space and we’ll prepare a quotation to suit. The more detail you share, the more accurate it will be. Photos of the room help a great deal.</p>
+          <ul class="contact__list" id="contact-list"></ul>
+          <div class="contact__steps">
+            <h3>What happens next</h3>
+            <ol>
+              <li>We review your enquiry and photos.</li>
+              <li>We contact you by your preferred method.</li>
+              <li>We arrange a site measurement if needed, then send your quotation.</li>
+            </ol>
+          </div>
+        </aside>
+
+        <div class="formcard reveal" id="formcard">
+          <div class="banner" id="form-banner" role="status" hidden></div>
+          <form id="enquiry" novalidate autocomplete="on">
+            <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+            <input type="hidden" name="quoted_product" id="quoted-product" value="" />
+            <div class="quoted" id="quoted" hidden>
+              <span>Quotation for: <strong id="quoted-name"></strong></span>
+              <button type="button" class="linkbtn" id="quoted-clear">Clear</button>
+            </div>
+
+            <fieldset class="fs">
+              <legend>1. Your details</legend>
+              <div class="row row--2">
+                <div class="field"><label for="f-name">Full name <b aria-hidden="true">*</b></label>
+                  <input id="f-name" name="full_name" type="text" autocomplete="name" required /><p class="err" id="e-f-name"></p></div>
+                <div class="field"><label for="f-phone">Phone number <b aria-hidden="true">*</b></label>
+                  <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+65 ..." required /><p class="err" id="e-f-phone"></p></div>
+              </div>
+              <div class="row row--2">
+                <div class="field"><label for="f-email">Email address <b aria-hidden="true">*</b></label>
+                  <input id="f-email" name="email" type="email" autocomplete="email" required /><p class="err" id="e-f-email"></p></div>
+                <div class="field"><span class="lbl" id="l-contact">Preferred contact method <b aria-hidden="true">*</b></span>
+                  <div class="seg" role="radiogroup" aria-labelledby="l-contact">
+                    <label><input type="radio" name="contact_method" value="Phone call" /><span>Phone call</span></label>
+                    <label><input type="radio" name="contact_method" value="WhatsApp" /><span>WhatsApp</span></label>
+                    <label><input type="radio" name="contact_method" value="Email" /><span>Email</span></label>
+                  </div><p class="err" id="e-contact_method"></p></div>
+              </div>
+            </fieldset>
+
+            <fieldset class="fs">
+              <legend>2. Your project</legend>
+              <div class="row row--2">
+                <div class="field"><label for="f-property">Property type <b aria-hidden="true">*</b></label>
+                  <select id="f-property" name="property_type" required>
+                    <option value="">Select…</option><option>HDB</option><option>Condominium</option><option>Landed property</option><option>Commercial property</option><option>Other</option>
+                  </select><p class="err" id="e-f-property"></p></div>
+                <div class="field"><label for="f-location">Property location <b aria-hidden="true">*</b></label>
+                  <input id="f-location" name="location" type="text" placeholder="Area or postal code" autocomplete="postal-code" required /><p class="err" id="e-f-location"></p></div>
+              </div>
+              <div class="row row--3">
+                <div class="field"><label for="f-area">Area size <b aria-hidden="true">*</b></label>
+                  <input id="f-area" name="area_size" type="number" inputmode="decimal" min="1" step="any" required /><p class="err" id="e-f-area"></p></div>
+                <div class="field"><label for="f-unit">Unit</label>
+                  <select id="f-unit" name="area_unit"><option value="sq ft">Square feet</option><option value="sq m">Square metres</option></select>
+                  <p class="hint" id="area-hint" aria-live="polite"></p></div>
+                <div class="field"><label for="f-rooms">Rooms / spaces <b aria-hidden="true">*</b></label>
+                  <input id="f-rooms" name="rooms" type="number" inputmode="numeric" min="1" max="99" step="1" required /><p class="err" id="e-f-rooms"></p></div>
+              </div>
+              <div class="row row--2">
+                <div class="field"><label for="f-flooring">Flooring you’re interested in <b aria-hidden="true">*</b></label>
+                  <select id="f-flooring" name="flooring_type" required></select><p class="err" id="e-f-flooring"></p></div>
+                <div class="field"><label for="f-finish">Preferred colour or finish</label>
+                  <input id="f-finish" name="preferred_finish" type="text" placeholder="e.g. light oak, grey stone look" /></div>
+              </div>
+              <div class="row row--2">
+                <div class="field"><span class="lbl" id="l-install">Is installation required? <b aria-hidden="true">*</b></span>
+                  <div class="seg" role="radiogroup" aria-labelledby="l-install">
+                    <label><input type="radio" name="installation_required" value="Yes" /><span>Yes</span></label>
+                    <label><input type="radio" name="installation_required" value="No, materials only" /><span>Materials only</span></label>
+                    <label><input type="radio" name="installation_required" value="Not sure" /><span>Not sure</span></label>
+                  </div><p class="err" id="e-installation_required"></p></div>
+                <div class="field"><label for="f-when">Desired installation date or timeframe</label>
+                  <select id="f-when" name="timeframe">
+                    <option value="">Select…</option><option>As soon as possible</option><option>Within 1 month</option><option>1 to 3 months</option><option>More than 3 months</option><option>Just planning for now</option>
+                  </select></div>
+              </div>
+            </fieldset>
+
+            <fieldset class="fs">
+              <legend>3. A few more details</legend>
+              <div class="row row--3">
+                <div class="field"><span class="lbl" id="l-remove">Existing flooring to be removed? <b aria-hidden="true">*</b></span>
+                  <div class="seg seg--sm" role="radiogroup" aria-labelledby="l-remove">
+                    <label><input type="radio" name="remove_existing" value="Yes" /><span>Yes</span></label>
+                    <label><input type="radio" name="remove_existing" value="No" /><span>No</span></label>
+                    <label><input type="radio" name="remove_existing" value="Not sure" /><span>Not sure</span></label>
+                  </div><p class="err" id="e-remove_existing"></p></div>
+                <div class="field"><span class="lbl" id="l-level">Floor level and ready? <b aria-hidden="true">*</b></span>
+                  <div class="seg seg--sm" role="radiogroup" aria-labelledby="l-level">
+                    <label><input type="radio" name="floor_level" value="Yes" /><span>Yes</span></label>
+                    <label><input type="radio" name="floor_level" value="No" /><span>No</span></label>
+                    <label><input type="radio" name="floor_level" value="Not sure" /><span>Not sure</span></label>
+                  </div><p class="err" id="e-floor_level"></p></div>
+                <div class="field"><span class="lbl" id="l-measure">Site measurement needed? <b aria-hidden="true">*</b></span>
+                  <div class="seg seg--sm" role="radiogroup" aria-labelledby="l-measure">
+                    <label><input type="radio" name="site_measurement" value="Yes" /><span>Yes</span></label>
+                    <label><input type="radio" name="site_measurement" value="No" /><span>No</span></label>
+                    <label><input type="radio" name="site_measurement" value="Not sure" /><span>Not sure</span></label>
+                  </div><p class="err" id="e-site_measurement"></p></div>
+              </div>
+              <div class="field"><label for="f-notes">Additional requirements or questions</label>
+                <textarea id="f-notes" name="notes" rows="4" maxlength="3000" placeholder="Anything else we should know: access, timing, patterns, skirting, stairs…"></textarea></div>
+
+              <div class="field">
+                <span class="lbl" id="l-photos">Photos of your existing flooring or room <small>(optional, up to 6 images, 8&nbsp;MB each)</small></span>
+                <div class="drop" id="drop">
+                  <input id="f-photos" name="photos" type="file" accept="image/jpeg,image/png,image/webp,image/heic" multiple aria-labelledby="l-photos" />
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V5M7.5 9.5L12 5l4.5 4.5M5 15v3.5h14V15"/></svg>
+                  <p><strong>Choose photos</strong> or drag them here</p>
+                </div>
+                <ul class="thumbs" id="thumbs"></ul>
+                <p class="err" id="e-photos"></p>
+              </div>
+            </fieldset>
+
+            <div class="consent field">
+              <label class="check"><input type="checkbox" name="consent" id="f-consent" required /><span>I agree to be contacted about this enquiry and to my details and photos being used to prepare a quotation. <b aria-hidden="true">*</b></span></label>
+              <p class="err" id="e-f-consent"></p>
+            </div>
+
+            <div class="errsum" id="errsum" role="alert" tabindex="-1" hidden></div>
+            <div class="submitrow">
+              <button type="submit" class="btn btn--solid btn--lg" id="submit"><span class="btn__label">Submit Enquiry</span><span class="spinner" aria-hidden="true"></span></button>
+              <p class="fine">Fields marked * are required. We only use your details to respond to your enquiry.</p>
+            </div>
+          </form>
+
+          <div class="result" id="result" hidden tabindex="-1">
+            <div class="result__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+            <h3>Thank you, your enquiry has been received</h3>
+            <p id="result-text"></p>
+            <button type="button" class="btn btn--ghost" id="result-again">Send another enquiry</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================== FOOTER ============================== -->
+  <footer class="footer">
+    <div class="wrap footer__grid">
+      <div class="footer__brand">
+        <div class="logo logo--light" id="footer-logo"></div>
+        <p data-brand-tagline>Flooring supply &amp; installation</p>
+      </div>
+      <nav class="footer__nav" aria-label="Footer">
+        <a href="#home">Home</a><a href="#flooring">Our Flooring</a><a href="#pricing">Pricing</a><a href="#projects">Projects</a>
+        <a href="#about">About Us</a><a href="#faq">FAQ</a><a href="#reviews">Reviews</a><a href="#contact">Contact Us</a>
+      </nav>
+      <div class="footer__contact" id="footer-contact"></div>
+    </div>
+    <div class="wrap footer__legal">
+      <p>© <span id="year"></span> <span data-brand-name>Maison Sol</span>. All rights reserved.</p>
+      <p>Product and project images on this site are 3D visualisations created for illustration, not photographs of completed work.</p>
+    </div>
+  </footer>
+
+  <!-- ============================== DIALOGS ============================== -->
+  <dialog class="dlg" id="product-dialog" aria-labelledby="pd-title">
+    <div class="dlg__box">
+      <button class="dlg__close" type="button" data-close aria-label="Close details"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      <div class="pd">
+        <div class="pd__media"><img id="pd-img" alt="" /><img id="pd-swatch" alt="" class="pd__swatch" /></div>
+        <div class="pd__body">
+          <p class="eyebrow" id="pd-cat"></p>
+          <h3 id="pd-title"></h3>
+          <p id="pd-long"></p>
+          <h4>Main benefits</h4>
+          <ul class="ticks" id="pd-benefits"></ul>
+          <h4>Available colours &amp; finishes <span class="ph-badge" data-sample-badge>Sample</span></h4>
+          <ul class="finish-list" id="pd-finishes"></ul>
+          <dl class="pd__facts" id="pd-facts"></dl>
+          <div class="pd__actions">
+            <button class="btn btn--solid" type="button" id="pd-quote">Get a Quote</button>
+            <button class="btn btn--ghost" type="button" data-close>Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="dlg dlg--light" id="lightbox" aria-label="Project image">
+    <button class="dlg__close dlg__close--light" type="button" data-close aria-label="Close image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <figure class="lb"><img id="lb-img" alt="" /><figcaption id="lb-cap"></figcaption></figure>
+  </dialog>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+
+</body></html>
